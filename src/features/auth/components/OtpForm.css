@@ -1,0 +1,47 @@
+.otp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.otp-form h2 {
+  font-size: 1.25rem;
+}
+
+.otp-inputs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.otp-inputs input {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fffcf8;
+  text-align: center;
+  font-weight: 700;
+}
+
+.otp-form button {
+  padding: 11px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+}
+
+.otp-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.otp-back {
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}

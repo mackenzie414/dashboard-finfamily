@@ -1,0 +1,32 @@
+:root {
+  --primary: #c2410c;
+  --primary-soft: #ffe8d1;
+  --bg: #fff8f1;
+  --surface: #fff;
+  --text: #1f1712;
+  --muted: #7a6e66;
+  --border: #f3e3d3;
+  font-family: 'Plus Jakarta Sans Variable', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
