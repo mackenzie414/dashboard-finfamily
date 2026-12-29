@@ -1,22 +1,14 @@
 import { NavLink } from 'react-router-dom'
-import {
-  ChartColumn,
-  CircleHelp,
-  FileText,
-  Image,
-  LayoutGrid,
-  Mail,
-} from 'lucide-react'
+import { CircleHelp, LayoutGrid, Mail, Trash2, Users } from 'lucide-react'
 import icon from '../../assets/icon.png'
 import './Sidebar.css'
 
 const menus = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutGrid },
-  { to: '/konten', label: 'Konten', icon: FileText },
-  { to: '/faq', label: 'FAQ', icon: CircleHelp },
-  { to: '/galeri', label: 'Galeri', icon: Image },
+  { to: '/pengguna', label: 'Pengguna', icon: Users },
   { to: '/pesan', label: 'Pesan', icon: Mail, count: 8 },
-  { to: '/umpan-balik', label: 'Umpan Balik', icon: ChartColumn },
+  { to: '/faq', label: 'FAQ', icon: CircleHelp },
+  { to: '/hapus-akun', label: 'Hapus Akun', icon: Trash2 },
 ]
 
 export default function Sidebar() {

@@ -1,0 +1,9 @@
+.content-page h1 { font-size: 1.8rem; }
+.content-page h2 { font-size: 1rem; }
+.content-page p { color: var(--muted); font-size: 0.8rem; }
+.content-grid { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin-top: 16px; }
+.content-box { flex: 1 1 260px; display: flex; flex-direction: column; gap: 8px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+.content-item { padding: 10px; text-align: left; background: none; border: 0; border-radius: 8px; }
+.content-item.active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+.content-box textarea { padding: 10px; font: inherit; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; resize: vertical; }
+.content-save { align-self: flex-start; padding: 9px 18px; background: var(--primary); color: #fff; border: 0; border-radius: 8px; }
